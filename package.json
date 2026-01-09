@@ -1,0 +1,22 @@
+{
+  "name": "com.unity.render-pipelines.universal.extension",
+  "description": "The Universal Render Pipeline (URP) extension",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "displayName": "Universal Render Pipeline Extension",
+  "dependencies": {
+    "com.unity.render-pipelines.core": "17.3.0",
+    "com.unity.render-pipelines.universal": "17.3.0"
+  },
+  "keywords": [
+    "graphics",
+    "rendering",
+    "render",
+    "pipeline"
+  ],
+  "author": {
+    "name": "tanweijian",
+    "url": "https://www.zhihu.com/people/tan-weijian",
+    "email": "tanweijian199412@gmail.com"
+  }
+}
